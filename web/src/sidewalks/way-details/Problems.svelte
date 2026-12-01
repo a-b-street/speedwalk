@@ -47,10 +47,14 @@
 
       {#if showProblemDetails}
         <LegendList
-          items={drawProblemDetails.features.map((f) => ({
-            label: f.properties.label,
-            color: f.properties.color,
-          }))}
+          items={[
+            ...new Map(
+              drawProblemDetails.features.map((f) => [
+                f.properties.label,
+                { label: f.properties.label, color: f.properties.color },
+              ]),
+            ).values(),
+          ]}
         />
       {/if}
     {/if}
