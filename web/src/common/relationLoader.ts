@@ -1,11 +1,11 @@
 import { convex } from "@turf/convex";
 import { feature } from "@turf/helpers";
-import { downloadGeneratedFile } from "svelte-utils";
+import { downloadGeneratedFile } from "abstreet-svelte-utils";
 import {
   overpassQueryForPolygon,
   fetchOverpass,
   saveCopy,
-} from "svelte-utils/osm";
+} from "abstreet-svelte-utils/osm";
 import * as backendPkg from "../../../backend/pkg";
 import { backend, refreshLoadingScreen } from "../";
 import osm2geojson from "osm2geojson-ultra";

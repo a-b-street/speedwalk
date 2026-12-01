@@ -7,10 +7,13 @@
     LineLayer,
     Control,
   } from "svelte-maplibre";
-  import { downloadGeneratedFile } from "svelte-utils";
+  import { downloadGeneratedFile } from "abstreet-svelte-utils";
   import LegendList from "./common/LegendList.svelte";
-  import { SplitComponent } from "svelte-utils/top_bar_layout";
-  import { constructMatchExpression, emptyGeojson } from "svelte-utils/map";
+  import { SplitComponent } from "abstreet-svelte-utils/top_bar_layout";
+  import {
+    constructMatchExpression,
+    emptyGeojson,
+  } from "abstreet-svelte-utils/map";
   import { backend, networkFilter, prettyPrintDistance } from "./";
   import CollapsibleCard from "./common/CollapsibleCard.svelte";
   import FilterNetworkCard from "./common/FilterNetworkCard.svelte";

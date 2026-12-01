@@ -29,18 +29,20 @@
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.1.0",
-    "zod": "^4.0.0",
     "@turf/bbox-polygon": "^7.3.1",
     "@turf/boolean-intersects": "^7.3.1",
     "@turf/convex": "^7.3.1",
     "@turf/helpers": "^7.3.1",
     "@turf/line-arc": "^7.3.1",
+    "abstreet-svelte-utils": "^0.0.10",
     "bootstrap": "^5.3.8",
     "mapillary-js": "^4.1.2",
+    "maplibre-draw-polygon": "^0.0.2",
+    "maplibre-gl": "^6.20.0",
     "osm-api": "^3.3.1",
     "osm2geojson-ultra": "^4.0.1",
-    "svelte-maplibre": "^1.2.5",
-    "svelte-utils": "github:a-b-street/svelte-utils",
-    "uuid": "^13.0.0"
+    "svelte-maplibre": "^2.0.1",
+    "uuid": "^13.0.0",
+    "zod": "^4.0.0"
   }
 }

@@ -1,7 +1,7 @@
 <script lang="ts">
   import * as OSM from "osm-api";
   import { onMount } from "svelte";
-  import { LocalStorageWrapper } from "svelte-utils";
+  import { LocalStorageWrapper } from "abstreet-svelte-utils";
   import {
     loggedInUser,
     useCase,

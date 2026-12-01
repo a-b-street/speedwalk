@@ -2,7 +2,7 @@
   import Auth from "./Auth.svelte";
   import logo from "../../assets/logo.svg?url";
   import { type Mode, mode, backend, useCase } from "../";
-  import { Modal } from "svelte-utils";
+  import { Modal } from "abstreet-svelte-utils";
   import LoadAnotherArea from "./LoadAnotherArea.svelte";
 
   let showInfo = $state(false);

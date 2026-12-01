@@ -10,10 +10,10 @@
     type WayProps,
   } from "../sidewalks";
   import { crossingLineLegendColors } from "../crossings/legend";
-  import { SplitComponent } from "svelte-utils/top_bar_layout";
+  import { SplitComponent } from "abstreet-svelte-utils/top_bar_layout";
   import { GeoJSON, LineLayer, CircleLayer } from "svelte-maplibre";
   import { hoverStateFilter } from "svelte-maplibre";
-  import { Loading } from "svelte-utils";
+  import { Loading } from "abstreet-svelte-utils";
   import {
     crossingLegendItems,
     getCrossingNodeCirclePaint,

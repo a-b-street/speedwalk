@@ -1,7 +1,7 @@
 <script lang="ts">
   import CollapsibleCard from "./CollapsibleCard.svelte";
   import NetworkFilter from "./NetworkFilter.svelte";
-  import { LocalStorageWrapper } from "svelte-utils";
+  import { LocalStorageWrapper } from "abstreet-svelte-utils";
 </script>
 
 <CollapsibleCard open={true}>

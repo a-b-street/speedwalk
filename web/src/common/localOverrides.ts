@@ -4,7 +4,7 @@
  * filterSegmentsInBoundary() filters segments by the loaded map boundary (bbox).
  */
 import type { GeoJSON } from "geojson";
-import { bbox } from "svelte-utils/map";
+import { bbox } from "abstreet-svelte-utils/map";
 import {
   type AddedCrossingSegment,
   type DeletedWaySegment,

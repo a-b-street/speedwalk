@@ -7,8 +7,11 @@
     type LayerClickInfo,
   } from "svelte-maplibre";
   import type { MapMouseEvent, ExpressionSpecification } from "maplibre-gl";
-  import { SplitComponent } from "svelte-utils/top_bar_layout";
-  import { constructMatchExpression, emptyGeojson } from "svelte-utils/map";
+  import { SplitComponent } from "abstreet-svelte-utils/top_bar_layout";
+  import {
+    constructMatchExpression,
+    emptyGeojson,
+  } from "abstreet-svelte-utils/map";
   import { backend, map, prettyPrintDistance, networkFilter } from "./";
   import NetworkFilter from "./common/NetworkFilter.svelte";
   import Jumbotron from "./common/Jumbotron.svelte";

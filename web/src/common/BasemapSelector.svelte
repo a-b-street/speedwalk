@@ -1,6 +1,6 @@
 <script lang="ts">
   import { originalBasemapStyles } from "../";
-  import { basemapStyles } from "svelte-utils/map";
+  import { basemapStyles } from "abstreet-svelte-utils/map";
   import AddBasemap from "./AddBasemap.svelte";
 
   let { basemap = $bindable() }: { basemap: string } = $props();

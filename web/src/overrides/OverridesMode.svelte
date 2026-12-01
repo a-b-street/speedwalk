@@ -28,7 +28,7 @@
     networkFilter,
     refreshLoadingScreen,
   } from "../";
-  import { emptyGeojson } from "svelte-utils/map";
+  import { emptyGeojson } from "abstreet-svelte-utils/map";
   import {
     GeoJSON,
     LineLayer,
@@ -38,12 +38,12 @@
     Marker,
   } from "svelte-maplibre";
   import type { MapMouseEvent } from "maplibre-gl";
-  import { SplitComponent } from "svelte-utils/top_bar_layout";
+  import { SplitComponent } from "abstreet-svelte-utils/top_bar_layout";
   import Jumbotron from "../common/Jumbotron.svelte";
   import CollapsibleCard from "../common/CollapsibleCard.svelte";
   import FilterNetworkCard from "../common/FilterNetworkCard.svelte";
   import LegendList from "../common/LegendList.svelte";
-  import { downloadGeneratedFile, Loading } from "svelte-utils";
+  import { downloadGeneratedFile, Loading } from "abstreet-svelte-utils";
   import type { FeatureCollection, LineString, Point } from "geojson";
   import { type NodeProps } from "../sidewalks";
   import { roadLineWidth } from "../sidewalks";

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Checkbox } from "svelte-utils";
+  import { Checkbox } from "abstreet-svelte-utils";
   import LegendListWrapper from "../common/LegendListWrapper.svelte";
   import LegendListItem from "../common/LegendListItem.svelte";
   import { backend, mutationCounter, prettyPrintDistance, sum } from "../";

@@ -1,6 +1,6 @@
 <script lang="ts">
   import { networkFilter } from "../";
-  import { Checkbox } from "svelte-utils";
+  import { Checkbox } from "abstreet-svelte-utils";
 </script>
 
 <div class="pt-2">

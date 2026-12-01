@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Map } from "maplibre-gl";
-  import { Checkbox, Modal } from "svelte-utils";
+  import { Checkbox, Modal } from "abstreet-svelte-utils";
   import { loggedInUser, map } from "../";
 
   let show = $state(false);

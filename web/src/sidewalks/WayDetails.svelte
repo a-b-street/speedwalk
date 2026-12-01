@@ -11,7 +11,7 @@
     mutationCounter,
     refreshLoadingScreen,
   } from "../";
-  import { Loading } from "svelte-utils";
+  import { Loading } from "abstreet-svelte-utils";
   import { CROSSING_LENGTH_WARNING_M, kindLabels, type WayProps } from "./";
   import Problems from "./way-details/Problems.svelte";
   import CenterlineTagActions from "./way-details/CenterlineTagActions.svelte";

@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { StyleSpecification } from "maplibre-gl";
-  import { basemapStyles } from "svelte-utils/map";
-  import { Modal } from "svelte-utils";
+  import { basemapStyles } from "abstreet-svelte-utils/map";
+  import { Modal } from "abstreet-svelte-utils";
 
   let { show = $bindable() }: { show: boolean } = $props();
 

@@ -1,7 +1,7 @@
 <script lang="ts">
   import { untrack } from "svelte";
   import CollapsibleCard from "../common/CollapsibleCard.svelte";
-  import { downloadGeneratedFile, Loading } from "svelte-utils";
+  import { downloadGeneratedFile, Loading } from "abstreet-svelte-utils";
   import {
     backend,
     loggedInUser,

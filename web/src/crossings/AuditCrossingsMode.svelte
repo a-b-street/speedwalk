@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Checkbox } from "svelte-utils";
+  import { Checkbox } from "abstreet-svelte-utils";
   import {
     LineLayer,
     GeoJSON,
@@ -8,10 +8,10 @@
     Popup,
     Control,
   } from "svelte-maplibre";
-  import { SplitComponent } from "svelte-utils/top_bar_layout";
+  import { SplitComponent } from "abstreet-svelte-utils/top_bar_layout";
   import { backend, mutationCounter, map } from "../";
   import type { Feature, FeatureCollection } from "geojson";
-  import { emptyGeojson } from "svelte-utils/map";
+  import { emptyGeojson } from "abstreet-svelte-utils/map";
   import CollapsibleCard from "../common/CollapsibleCard.svelte";
   import Jumbotron from "../common/Jumbotron.svelte";
   import { getMapViewport, getIdUrl } from "../common/osmEditorUrls";

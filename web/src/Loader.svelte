@@ -1,9 +1,9 @@
 <script lang="ts">
   import { PolygonToolLayer } from "maplibre-draw-polygon";
-  import { SplitComponent } from "svelte-utils/top_bar_layout";
-  import { bbox } from "svelte-utils/map";
-  import { Loading } from "svelte-utils";
-  import { OsmLoader } from "svelte-utils/osm";
+  import { SplitComponent } from "abstreet-svelte-utils/top_bar_layout";
+  import { bbox } from "abstreet-svelte-utils/map";
+  import { Loading } from "abstreet-svelte-utils";
+  import { OsmLoader } from "abstreet-svelte-utils/osm";
   import * as backendPkg from "../../backend/pkg";
   import { backend, refreshLoadingScreen, map } from "./";
   import type { Feature, Polygon } from "geojson";

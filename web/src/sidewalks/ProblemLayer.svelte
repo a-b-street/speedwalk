@@ -2,7 +2,7 @@
   import { roadLineWidth } from "./";
   import { GeoJSON, LineLayer, CircleLayer } from "svelte-maplibre";
   import type { FeatureCollection, Feature } from "geojson";
-  import { isLine, isPoint } from "svelte-utils/map";
+  import { isLine, isPoint } from "abstreet-svelte-utils/map";
 
   let {
     drawProblems,

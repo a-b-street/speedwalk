@@ -14,9 +14,9 @@
   import { colors, type NodeProps, type WayProps } from "./";
   import type { ExpressionSpecification } from "maplibre-gl";
   import { GeoJSON, CircleLayer, Control, Popup } from "svelte-maplibre";
-  import { SplitComponent } from "svelte-utils/top_bar_layout";
-  import { emptyGeojson } from "svelte-utils/map";
-  import { Checkbox, Loading } from "svelte-utils";
+  import { SplitComponent } from "abstreet-svelte-utils/top_bar_layout";
+  import { emptyGeojson } from "abstreet-svelte-utils/map";
+  import { Checkbox, Loading } from "abstreet-svelte-utils";
   import type {
     Feature,
     LineString,

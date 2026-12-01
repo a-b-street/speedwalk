@@ -21,7 +21,7 @@
     isLine,
     emptyGeojson,
     constructMatchExpression,
-  } from "svelte-utils/map";
+  } from "abstreet-svelte-utils/map";
   import type {
     Feature,
     LineString,

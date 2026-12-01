@@ -1,5 +1,9 @@
 <script lang="ts">
-  import { Checkbox, Loading, LocalStorageWrapper } from "svelte-utils";
+  import {
+    Checkbox,
+    Loading,
+    LocalStorageWrapper,
+  } from "abstreet-svelte-utils";
   import {
     backend,
     mutationCounter,

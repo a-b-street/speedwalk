@@ -1,5 +1,5 @@
 import type { Feature } from "geojson";
-import { constructMatchExpression } from "svelte-utils/map";
+import { constructMatchExpression } from "abstreet-svelte-utils/map";
 import type { ExpressionSpecification } from "maplibre-gl";
 
 /** Length in meters above which a crossing-tagged way is considered suspicious (may need splitting). */

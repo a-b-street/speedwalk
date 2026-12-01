@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { FeatureCollection, Geometry } from "geojson";
-  import { Checkbox } from "svelte-utils";
+  import { Checkbox } from "abstreet-svelte-utils";
   import LegendList from "../../common/LegendList.svelte";
 
   let {

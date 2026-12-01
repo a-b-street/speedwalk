@@ -10,7 +10,7 @@
     FillLayer,
     SymbolLayer,
   } from "svelte-maplibre";
-  import { emptyGeojson } from "svelte-utils/map";
+  import { emptyGeojson } from "abstreet-svelte-utils/map";
   import { untrack, onDestroy } from "svelte";
   import logo from "../../assets/Mapillary_logo.svg";
   import lineArc from "@turf/line-arc";

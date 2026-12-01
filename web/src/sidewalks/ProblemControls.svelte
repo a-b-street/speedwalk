@@ -3,7 +3,7 @@
   import type { FeatureCollection, LineString, Point } from "geojson";
   import type { NodeProps, WayProps } from "./";
   import { map } from "../";
-  import { bbox } from "svelte-utils/map";
+  import { bbox } from "abstreet-svelte-utils/map";
 
   let {
     nodes,
@@ -137,7 +137,7 @@
       <p>
         A footway crosses a road, but there's no crossing node. The footway
         should maybe be split into a <i>footway=crossing</i>
-         way, with a crossing node added. This may not always be applicable for crossing
+        way, with a crossing node added. This may not always be applicable for crossing
         small roads. Follow local mapping conventions.
       </p>
     {:else if show == "separate sidewalks should be continued here"}

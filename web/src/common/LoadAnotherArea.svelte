@@ -6,14 +6,14 @@
     fetchOverpass,
     OverpassServerSelector,
     saveCopy,
-  } from "svelte-utils/osm";
+  } from "abstreet-svelte-utils/osm";
   import {
     downloadGeneratedFile,
     Checkbox,
     Loading,
     Modal,
     LocalStorageWrapper,
-  } from "svelte-utils";
+  } from "abstreet-svelte-utils";
 
   let show = $state(false);
   let loading = $state("");

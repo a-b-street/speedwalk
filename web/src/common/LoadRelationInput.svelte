@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Loading } from "svelte-utils";
+  import { Loading } from "abstreet-svelte-utils";
   import { loadRelationAndCreateSpeedwalk } from "./relationLoader";
 
   let {

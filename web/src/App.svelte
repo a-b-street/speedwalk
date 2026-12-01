@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { setWorkerUrl } from "maplibre-gl";
+  import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
   import "bootstrap/dist/css/bootstrap.min.css";
   import "bootstrap/dist/js/bootstrap.min.js";
   import "@fortawesome/fontawesome-free/css/all.min.css";
@@ -10,9 +12,13 @@
   import { onMount, untrack } from "svelte";
   import { backend, mode, map as mapStore } from "./";
   import type { Map } from "maplibre-gl";
-  import { basemapStyles, Geocoder, StandardControls } from "svelte-utils/map";
+  import {
+    basemapStyles,
+    Geocoder,
+    StandardControls,
+  } from "abstreet-svelte-utils/map";
   import ActionBar from "./common/ActionBar.svelte";
-  import { leftTarget, Layout } from "svelte-utils/top_bar_layout";
+  import { leftTarget, Layout } from "abstreet-svelte-utils/top_bar_layout";
   import * as backendPkg from "../../backend/pkg";
   import SidewalksMode from "./sidewalks/SidewalksMode.svelte";
   import AuditCrossingsMode from "./crossings/AuditCrossingsMode.svelte";
@@ -22,6 +28,8 @@
   import OverridesMode from "./overrides/OverridesMode.svelte";
   import StudyAreaFade from "./common/StudyAreaFade.svelte";
   import NavBar from "./common/NavBar.svelte";
+
+  setWorkerUrl(workerUrl);
 
   onMount(async () => {
     await backendPkg.default();
