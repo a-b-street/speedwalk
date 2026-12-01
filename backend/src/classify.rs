@@ -1,5 +1,10 @@
+use std::collections::HashMap;
+
+use osm_reader::NodeID;
 use serde::Serialize;
 use utils::Tags;
+
+use crate::Node;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize)]
 pub enum Kind {
@@ -24,7 +29,28 @@ pub enum Kind {
 }
 
 impl Kind {
-    pub fn classify(tags: &Tags) -> Self {
+    pub fn classify_way(tags: &Tags, node_ids: &[NodeID], nodes: &HashMap<NodeID, Node>) -> Self {
+        let kind = Self::classify_tags(tags);
+        // Special case: highway=footway, footway=link with a crossing=informal node in the middle
+        // counts as a Crossing.
+        // This is deliberately strict; footway=link and a formal crossing seems like a strange
+        // combo, so still flag as problematic.
+        if kind == Self::Other
+            && tags.is("highway", "footway")
+            && tags.is("footway", "link")
+            && node_ids.len() > 2
+            && node_ids[1..node_ids.len() - 1].iter().any(|n| {
+                nodes
+                    .get(n)
+                    .is_some_and(|n| n.tags.is("crossing", "informal"))
+            })
+        {
+            return Self::Crossing;
+        }
+        kind
+    }
+
+    fn classify_tags(tags: &Tags) -> Self {
         // TODO Maybe count more combos as sidewalks.
         // https://github.com/a-b-street/speedwalk/issues/23
         if tags.is("highway", "footway") && tags.is("footway", "sidewalk") {
@@ -115,7 +141,7 @@ mod tests {
     use super::*;
 
     #[test]
-    fn test_classify() {
+    fn test_classify_tags() {
         let mut ok = true;
         for (input, expected) in [
             (vec!["sidewalk:both=yes"], Kind::RoadWithTags),
@@ -143,7 +169,7 @@ mod tests {
                 Kind::RoadWithTags,
             ),
         ] {
-            let actual = Kind::classify(&Tags::new_from_pairs(&input));
+            let actual = Kind::classify_tags(&Tags::new_from_pairs(&input));
             if actual != expected {
                 println!("For {input:?}, expected {expected:?} but got {actual:?}\n");
                 ok = false;

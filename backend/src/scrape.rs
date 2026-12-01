@@ -70,7 +70,7 @@ pub fn scrape_osm(input_bytes: &[u8], maybe_boundary_wgs84: Option<Polygon>) -> 
                 }
 
                 let linestring = LineString::new(pts);
-                let kind = Kind::classify(&tags);
+                let kind = Kind::classify_way(&tags, &node_ids, &nodes);
                 ways.insert(
                     id,
                     Way {

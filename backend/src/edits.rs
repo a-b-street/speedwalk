@@ -712,7 +712,7 @@ impl Speedwalk {
                     }
                 }
             }
-            way.kind = Kind::classify(&way.tags);
+            way.kind = Kind::classify_way(&way.tags, &way.node_ids, &self.derived_nodes);
             way.modified = true;
         }
         for (way, node_ids) in &edits.change_way_nodes {
@@ -729,6 +729,11 @@ impl Speedwalk {
             );
 
             // Don't mark the way's nodes as modified
+
+            // New crossing nodes may change the classification
+            if way.kind == Kind::Other {
+                way.kind = Kind::classify_way(&way.tags, &way.node_ids, &self.derived_nodes);
+            }
         }
 
         // Recalculate the mapping from node to way_ids
