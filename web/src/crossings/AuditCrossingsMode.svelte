@@ -43,16 +43,12 @@
   );
 
   let hovered: (Feature & MapGeoJSONFeature) | undefined = $state();
-  let debugArms = $derived(
-    hovered ? JSON.parse(hovered.properties!.arms) : emptyGeojson(),
-  );
+  let debugArms = $derived(hovered ? hovered.properties!.arms : emptyGeojson());
   let debugCrossings = $derived(
-    hovered ? JSON.parse(hovered.properties!.crossings) : emptyGeojson(),
+    hovered ? hovered.properties!.crossings : emptyGeojson(),
   );
   let debugExplicitNonCrossings = $derived(
-    hovered
-      ? JSON.parse(hovered.properties!.explicit_non_crossings)
-      : emptyGeojson(),
+    hovered ? hovered.properties!.explicit_non_crossings : emptyGeojson(),
   );
   let crossingCount = $derived(debugCrossings.features.length);
   let explicitNonCrossingCount = $derived(
@@ -212,7 +208,7 @@
             <h4>Node {props.id}</h4>
             <table class="table table-bordered">
               <tbody>
-                {#each Object.entries(JSON.parse(props.tags || "{}")) as [key, value]}
+                {#each Object.entries(props.tags ?? {}) as [key, value]}
                   <tr>
                     <td>{key}</td>
                     <td>{value}</td>

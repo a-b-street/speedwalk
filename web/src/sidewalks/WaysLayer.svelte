@@ -59,6 +59,7 @@
       layers: ["speedwalk-ways"],
     })) {
       // Find the original feature in the GJ, to avoid having to parse nested properties
+      // TODO Maybe unnecessary now, unless the geometry happens to be split by tiling
       pinnedWay = ways.features.find((f) => f.id == rendered.id)!;
       break;
     }

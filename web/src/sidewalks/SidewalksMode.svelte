@@ -182,13 +182,12 @@
         <Popup openOn="hover">
           {#snippet children({ data })}
             {@const props = data?.properties ?? {}}
-            {@const problems = JSON.parse(props.problems)}
 
             <h4>Node {props.id}</h4>
             <p>Ways: {props.way_ids}</p>
             <table class="table table-bordered">
               <tbody>
-                {#each Object.entries(JSON.parse(props.tags || "{}")) as [key, value]}
+                {#each Object.entries(props.tags ?? {}) as [key, value]}
                   <tr>
                     <td>{key}</td>
                     <td>{value}</td>
@@ -197,10 +196,10 @@
               </tbody>
             </table>
 
-            {#if problems.length}
+            {#if props.problems.length}
               <u>Problems:</u>
 
-              {#each problems as problem}
+              {#each props.problems as problem}
                 <p>{problem.note}</p>
               {/each}
             {/if}
